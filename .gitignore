@@ -1,0 +1,7 @@
+# .gitignore
+*.pth
+*.onnx
+*.mxq
+*.zip
+__pycache__/
+.ipynb_checkpoints/
